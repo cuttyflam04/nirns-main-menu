@@ -1,0 +1,14 @@
+# Copyrighted or heavy media stays local (Hunt: Showdown clips, Nyghtfall/Nyghttones music, renders, AI images)
+output/
+tests/
+build/
+sources/ai/
+sources/hunt_vp9/
+sources/nyghtfall/
+prompts/refs/
+*.mp4
+*.wav
+*.m4a
+*.mp3
+*.swf
+__pycache__/
